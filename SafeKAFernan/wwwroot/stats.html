@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Incident Dashboard</title>
+    <link rel="stylesheet" href="StyleSheet.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="header">
+        <h1>Incident Dashboard</h1>
+    </header>
+
+    <section class="controls">
+        <label for="datePicker">📅 Pick a date:</label>
+        <input type="date" id="datePicker" />
+    </section>
+
+    <main class="dashboard-grid">
+        <!-- Top row: timeline and pie -->
+        <div class="chart-card wide">
+            <h2>Incident 24H (Incident Timeline)</h2>
+            <canvas id="timelineChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h2>Incident Percentage (Category Distribution)</h2>
+            <canvas id="pieChart"></canvas>
+        </div>
+
+        <!-- Bottom row: line chart full width -->
+        <div class="chart-card full">
+            <h2>Incident Trend (Monthly Trend)</h2>
+            <canvas id="lineChart"></canvas>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Incident Dashboard | Data from SKF Database</p>
+    </footer>
+
+    <script src="JavaScript.js"></script>
+</body>
+</html>
